@@ -1,0 +1,5 @@
+# Folder penyimpanan bukti pembayaran pelanggan (JPG / PNG / WEBP)
+Options -Indexes
+<FilesMatch "\.(php|phtml|php3|php4|php5|phar)$">
+  Require all denied
+</FilesMatch>
